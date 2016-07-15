@@ -1,22 +1,29 @@
 ## **CannaCoin Roadmap - 2016**
 
+This roadmap will be updated as community members collaborate on new projects.
+
 ### Quarter 3
 
-* Launch and update website
-* Continue to improve network by adding more staking addresses
-* Find 3rd party to confirm wallet change
-* Renew Bit Node Service
-* Renew Crypto Chainz Blockchain Service
-* Get listed on Cryptopia and Bleutrade Exchanges
+* [ ] Launch new website
+* [ ] Continue to improve network by adding more staking addresses
+* [ ] Take 3rd party offers to confirm wallet update
+* [ ] Get listed on Cryptopia and Bleutrade Exchanges
+* [ ] CCN Bounty Program - for community members
 
 ### Quarter 4
-* Launch 420cointalk.com - new forum for marijuana themed crypto coins
-* CCN Bounty Program - for community members
-* CannaCoin Store - a place to spend CannaCoins
+* [ ] Launch 420cointalk.com - new forum for marijuana themed crypto coins (hosted by CannaCoin)
+* [ ] Compiling and running the CannaCoin wallet on the Raspberry Pi: Video walk-through
+* [ ] Create a new faucet
+* [ ] CannaCoin Store - a place to spend your coins
+* [ ] Renew Bit Node Service
+* [ ] Renew Crypto Chainz Blockchain Service
+
+### Future Projects
+* [ ] CCN Multipool - mines any algo then converts payouts into CannaCoin
+
 
 ### Marketing and Promotion
-* 4/20/2017: Denver, Colorado. 420 Convention (8-bit)
-
+* [ ] 4/20/2017: Denver, Colorado. 420 Convention (8-bit)
 
 
 
