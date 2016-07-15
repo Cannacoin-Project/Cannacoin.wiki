@@ -1,5 +1,3 @@
-## **CannaCoin Roadmap - 2016**
-
 This roadmap will be updated as community members collaborate on new projects.
 
 ### Quarter 3
