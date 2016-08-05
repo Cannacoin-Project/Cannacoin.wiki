@@ -1,1 +1,1 @@
-Welcome to the Cannacoin wiki!
+Welcome to the Cannacoin wiki! The roadmap will be updated as community members collaborate on new projects.
