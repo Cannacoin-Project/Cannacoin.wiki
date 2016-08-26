@@ -5,7 +5,7 @@ This roadmap will be updated as community members collaborate on new projects.
 * [x] Launch new website
 * [x] Continue to improve network by adding more staking addresses
 * [ ] Take 3rd party offers to confirm wallet update
-* [ ] Get listed on Cryptopia *Not seeking out Bleutrade as they're not responding to support tickets
+* [ ] Get listed on Cryptopia
 * [ ] CCN Bounty Program - for community members
 * [ ] Bitcointalk Page - German translation 
 
