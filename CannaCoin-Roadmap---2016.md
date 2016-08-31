@@ -9,7 +9,7 @@ This roadmap will be updated as community members collaborate on new projects.
 * [ ] CCN Bounty Program - for community members
 * [ ] Bitcointalk Page - German translation 
 
-*Note - We're no longer perusing the Bleutrade exchange as they are non responsive to support tickets
+*Note - We're no longer pursuing the Bleutrade exchange as they're non responsive to support tickets
 
 ### Quarter 4
 * [ ] Launch 420cointalk.com - new forum for marijuana themed crypto coins (hosted by CannaCoin)
