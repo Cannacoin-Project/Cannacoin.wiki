@@ -9,6 +9,8 @@ This roadmap will be updated as community members collaborate on new projects.
 * [ ] CCN Bounty Program - for community members
 * [ ] Bitcointalk Page - German translation 
 
+*Note- We are no longer seeking Bleutrade as they are non responsive to support tickets
+
 ### Quarter 4
 * [ ] Launch 420cointalk.com - new forum for marijuana themed crypto coins (hosted by CannaCoin)
 * [ ] Compiling and running the CannaCoin wallet on the Raspberry Pi: Video walk-through
