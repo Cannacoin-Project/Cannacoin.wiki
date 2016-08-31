@@ -20,7 +20,7 @@ This roadmap will be updated as community members collaborate on new projects.
 * [ ] Renew Crypto Chainz Blockchain Service
 
 ### Future Projects
-* [x] CCN Multipool - mines any algo then converts payouts into CannaCoin (Community member @pool_updates created http://themultipool.com)
+* [ ] CCN Multipool - mines any algo then converts payouts into CannaCoin
 
 
 ### Marketing and Promotion
