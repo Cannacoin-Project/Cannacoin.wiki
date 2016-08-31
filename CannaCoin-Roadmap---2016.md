@@ -2,7 +2,7 @@ This roadmap will be updated as community members collaborate on new projects.
 
 ### Quarter 3
 
-* [x] Launch new website
+* [x] Launch new website www.CannaCoin.tech
 * [x] Continue to improve network by adding more staking addresses
 * [ ] Take 3rd party offers to confirm wallet update
 * [ ] Get listed on Cryptopia (Cryptopia approved for voting on 8/29/16)
